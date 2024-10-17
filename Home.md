@@ -1,7 +1,10 @@
-Welcome to the RepoTest1 wiki!
-en este trabajo vamos a ver como crear un espacio de trabajo con java(jdf), NetBeans(ided) Git y el sistema web del repositorio llamado GitHub
+primer trabajo 
+
+En este trabajo vamos a ver como crear un espacio de trabajo con java(jdf), NetBeans(ided) Git y el sistema web del repositorio llamado GitHub
 (pon fotos de todo)
+
 paso 1: creación de usuario de github
+
 ![image](https://github.com/user-attachments/assets/e5c87427-8035-4fce-927f-d138c7f8f720)
 ![image](https://github.com/user-attachments/assets/dcda89c3-4e64-46fc-8557-a121993258c3)
 
